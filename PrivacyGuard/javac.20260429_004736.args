@@ -1,0 +1,11 @@
+-cp
+.:/usr/share/java/opencv4/opencv-460.jar
+src/main/java/com/privacyguard/core/SessionManager.java
+src/main/java/com/privacyguard/core/FrameResult.java
+src/main/java/com/privacyguard/core/CameraService.java
+src/main/java/com/privacyguard/core/FaceDetectionService.java
+src/main/java/com/privacyguard/util/OpenCVLoader.java
+src/main/java/com/privacyguard/util/MatToBufferedImage.java
+src/main/java/com/privacyguard/PrivacyGuardApp.java
+src/main/java/com/privacyguard/ui/MainWindow.java
+src/main/java/com/privacyguard/ui/CameraPanel.java
